@@ -1,0 +1,59 @@
+ body {
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif, sans-serif;
+            margin: 20px;
+            background-color: #eed6e0;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .controls {
+            margin: 20px ;
+            border : 2px solid black;
+            border-radius: 15px;
+            padding: 10px 10px 5px 5px;
+            display : flex;
+        }
+
+        .cards {
+            display: flex;
+            padding: 20px;
+            gap: 60px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: rgb(220, 166, 166);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 15px 15px rgba(0, 0, 0, 0.1);
+            width: 100px;
+        }
+
+        .card h3 {
+            margin: 0;
+        }
+
+        .card p {
+            font-size: 24px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .chart-container {
+            background: rgb(220, 166, 166);
+            padding: 20px;
+            margin: 13px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        #deviceSelect {
+            background-color: rgba(219, 219, 219, 0.417);
+
+    width: 100px;
+    height: 20px;
+    margin: 1px 1px 1px 10px;
+    
+}
